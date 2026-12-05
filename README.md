@@ -12,7 +12,7 @@
 
 </div>
 
-## 👋 Sobre mí
+## <img src="https://cdn.simpleicons.org/gravatar/FF8A1F" width="26" height="26" align="absmiddle" alt="" /> Sobre mí
 
 <img align="right" width="260" src="assets/portrait-ascii.gif" alt="Retrato de Henry en ASCII art, animado celda por celda" />
 
@@ -23,7 +23,7 @@ Software & AI Agent Engineer en **Interbank** (Lima, Perú). Automatizo procesos
 - ☁️ Core team de **AWS Student Builder Group Perú**
 - 🎤 Speaker en comunidades tech de todo el Perú (Lima, Ayacucho, Iquitos, Trujillo, Ica)
 
-## 🛠️ Stack
+## <img src="https://cdn.simpleicons.org/stackshare/FF8A1F" width="26" height="26" align="absmiddle" alt="" /> Stack
 
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
@@ -69,7 +69,7 @@ Software & AI Agent Engineer en **Interbank** (Lima, Perú). Automatizo procesos
 
 **Agentes de IA:** Google ADK · Microsoft Agent Framework · Azure AI Foundry · LangChain · Koog · RAG · A2A · MCP
 
-## 🚀 Proyectos destacados
+## <img src="https://cdn.simpleicons.org/git/FF8A1F" width="26" height="26" align="absmiddle" alt="" /> Proyectos destacados
 
 | Proyecto | Descripción | Stack |
 | --- | --- | --- |
@@ -80,11 +80,11 @@ Software & AI Agent Engineer en **Interbank** (Lima, Perú). Automatizo procesos
 | [tenty-parser](https://github.com/Keniding/tenty-parser) | CLI en PyPI para convertir JSON, YAML y TOON; ~45% menos tokens al servir datos a LLMs | Python · Typer · Pydantic |
 | [combobulating-orbs](https://github.com/Keniding/combobulating-orbs) | Indicadores de carga "thinking orb" para UIs de IA, 15 estados, web y nativo | React · TypeScript · npm |
 
-## 📊 GitHub
+## <img src="https://cdn.simpleicons.org/github/FF8A1F" width="26" height="26" align="absmiddle" alt="" /> GitHub
 
 <img src="https://raw.githubusercontent.com/Keniding/Keniding/output/snake.svg" alt="Snake animation" />
 
-## 📫 Contacto
+## <img src="https://cdn.simpleicons.org/gmail/FF8A1F" width="26" height="26" align="absmiddle" alt="" /> Contacto
 
 <div align="center">
   <a href="https://www.linkedin.com/in/henry-keniding-tarazona-lazaro-277726249" target="_blank">
