@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero-ascii.gif" width="100%" alt="Paisaje en ASCII art, animado celda por celda" />
+<!--<img src="assets/hero-ascii.gif" width="100%" alt="Paisaje en ASCII art, animado celda por celda" />-->
 
 # Henry Keniding
 
